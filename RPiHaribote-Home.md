@@ -1,15 +1,18 @@
-Welcome to the RPiHaribote wiki!
+# Welcome to the RPiHaribote wiki!
 
-What's this:
+## What's this:
   This is Raspberry Pi porting of Haribote OS
 
-What is Haribote OS?:
+## What is Haribote OS?:
   Haribote is an OS for educational purpose released by Hidemi Kawai 
 in 2006 for educational purpose for x86. The uniqueness of the OS was 
 that it was released as a form of a book that explains the every line 
 of the codes, so the reader can learn how OS works.
 
-What can it do?
+## What platform does it run?:
+  It runs on Raspberry Pi B+ Rev2.0. I haven't tested with other platform yet.
+
+## What can it do?
   It is an educational purpose OS, so it does very little. Still it comes with the followin functions
   - Provides basic GUI
   - Support input from mouse and keyboard
@@ -23,13 +26,16 @@ What can it do?
   - Provides basic APIs for applications, such as file read, graphic drawing, keyboard input, etc.
   - Comes with some applications such as text file viewer, MML player, an invader-like game, etc.
 
-Where can you get the original Haribote OS?:
+## Where can you get the original Haribote OS?:
   You can download it from here
   https://book.mynavi.jp/supportsite/detail/4839919844.html
   The support web page is here
   http://oswiki.osask.jp/
+  and here
+  http://hrb.osask.jp/wiki/
 
-What has been changed?
+## What has been changed from the original Haribote?
+  All the functionalities that depends on CPU function or DOS/Windows platform is replaced with the ones for ARM and Raspberry PI.
   Basically, all assembler codes are written from scratch to adapt to ARM architecture.
   Compiler tool-chain is moved to gcc, instead of Haribote's unique tool chain.
   All the peripheral access has been rebuilt from scratch. Mouse/keyboard support is 
@@ -43,7 +49,7 @@ What has been changed?
   FAT16 is supported instead of FAT12
   Bootloader is removed.
 
-Usage:
+
 
 
 
