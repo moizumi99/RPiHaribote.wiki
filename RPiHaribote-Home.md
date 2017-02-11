@@ -5,9 +5,11 @@
 
 ## What is Haribote OS?:
   Haribote is an OS for educational purpose released by Hidemi Kawai 
-in 2006 for educational purpose for x86. The uniqueness of the OS was 
-that it was released as a form of a book that explains the every line 
-of the codes, so the reader can learn how OS works.
+in 2006 for x86. The uniqueness of the OS was that it was released as 
+a form of a book "30 nichi-de dekiru! OS jisaku nyumon ("Let's build an OS in 30 days") that explains every line 
+of the code, so the reader can learn how OS works.
+You can buy the book from here. Highly recommended read if you read Japanese and are interested in the inner mechanism of operating system.
+https://book.mynavi.jp/ec/products/detail/id=22078
 
 ## What platform does it run?:
   It runs on Raspberry Pi B+ Rev2.0. I haven't tested with other platform yet.
