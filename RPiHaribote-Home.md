@@ -36,18 +36,18 @@ of the codes, so the reader can learn how OS works.
 
 ## What has been changed from the original Haribote?
   All the functionalities that depends on CPU function or DOS/Windows platform is replaced with the ones for ARM and Raspberry PI.
-  Basically, all assembler codes are written from scratch to adapt to ARM architecture.
-  Compiler tool-chain is moved to gcc, instead of Haribote's unique tool chain.
-  All the peripheral access has been rebuilt from scratch. Mouse/keyboard support is 
+  - Basically, all assembler codes are written from scratch to adapt to ARM architecture.
+  - Compiler tool-chain is moved to gcc, instead of Haribote's unique tool chain.
+  - All the peripheral access has been rebuilt from scratch. Mouse/keyboard support is 
   realized by CSUD (https://github.com/Chadderz121/csud). Timer support is Re-written. 
-  Graphic is written. Beep sound is enabled using PWM at very low frequency.
-  Instead of the segmentation used in the original Haribote, paging is used to realize 
+  - Graphic initialization is written from scratch. Beep sound is enabled using PWM at very low frequency.
+  - Instead of the segmentation used in the original Haribote, paging is used to realize 
   protection and multi-tasking
-  Multi-tasking related codes are all re-built from scratch
-  UART support and JTAG support is added
-  Files are read from SDCARD instead of floppy disk
-  FAT16 is supported instead of FAT12
-  Bootloader is removed.
+  - Multi-tasking related codes are all re-built from scratch
+  - UART support and JTAG support is added
+  - Files are read from SDCARD instead of floppy disk
+  - FAT16 is supported instead of FAT12
+  - Bootloader is removed.
 
 
 
