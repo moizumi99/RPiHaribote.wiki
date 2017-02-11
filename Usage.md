@@ -2,7 +2,10 @@
 - Copy your Raspberry Pi Raspbian OS boot directory to a new SD CARD. Only the FAT16 region that includes kernel.img need to be copied. Format needs to be FAT16.
 - Then, overwrite kernel.img in the new SDCARD with the one in /bin directory.
 - Copy "xxx.out" files to the same directory. Copy "xxx.org" files as well.
-- Insert the SDCARD to your Raspberry PI B+, connect USB keryboard and mouse (please see the limitation section). - Connect Raspberry Pi to display. (Only HDMI connection has been tested.)
+- Insert the SDCARD to your Raspberry PI B+
+- Connect USB keryboard and mouse (please see the limitation section).
+- Connect display. (Only HDMI connection has been tested.)
+- (Optional) Connect a loud speaker if you want to play music (Spoiler alert: very bad sound quality)
 - And boot.
 
 # Keys
