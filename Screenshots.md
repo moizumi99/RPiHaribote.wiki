@@ -5,5 +5,5 @@
 ![GUI Applications](https://github.com/moizumi99/RPiHaribote/blob/master/Screenshot/DSC03107_edited-1.jpg)
 
 ## Video of the live demo
-[https://youtu.be/yCipMKWbH74](Link to Youtube)
+[Link to Youtube vide of the demo](https://youtu.be/yCipMKWbH74)
 
