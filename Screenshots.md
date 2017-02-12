@@ -5,4 +5,5 @@
 ![GUI Applications](https://github.com/moizumi99/RPiHaribote/blob/master/Screenshot/DSC03107_edited-1.jpg)
 
 ## Video of the live demo
-![Video of the game and music](https://youtu.be/yCipMKWbH74)
+[https://youtu.be/yCipMKWbH74](Link to Youtube)
+
