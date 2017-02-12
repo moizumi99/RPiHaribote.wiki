@@ -1,4 +1,5 @@
 # Welcome to the RPiHaribote wiki!
+![Screenshot with RaspberryPi](https://github.com/moizumi99/RPiHaribote/blob/master/Screenshot/1-DSC03105.JPG)
 
 ## What's this:
   This is Raspberry Pi porting of Haribote OS
