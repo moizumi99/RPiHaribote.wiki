@@ -33,6 +33,10 @@
 ### Add BMP to the image viewer
 * Convert the original NASM to C or ARM assembler
 
+### Support arbitrary stack size
+* Original Haribote allows a user to specify stack size, but this version has fixed stack size of 1MB
+* Either allow the user to specify the stack size, or make it automatically grow
+
 ### Support Raspberry Pi2
 
 # Wishlist
