@@ -1,21 +1,21 @@
 # To-do list
 ## High priority
 ### Fix tview bug
-+ Currently, tview does not accept any option. Error may be coming from memory
+* Currently, tview does not accept any option. Error may be coming from memory
 ### Fix sdcard.c
-+ control2 is removed
-+ Need to fix clock divider
+* control2 is removed
+* Need to fix clock divider
 ### Improve ELF support
-+Current implementation of 32KB of 0s. Remove it.
-+Current implementation assumes the code start from 0x80008000. Make it closer to 0x8000000.
+* Current implementation of 32KB of 0s. Remove it.
+* Current implementation assumes the code start from 0x80008000. Make it closer to 0x8000000.
 ### Add tek (decompression) support
 ### Improve FAT16 support
-+ Current implementation is bare minimum. It may not work with other SDCARD formatted differently
+* Current implementation is bare minimum. It may not work with other SDCARD formatted differently
 ## Medium priority
 ### Improve memory map
-+ Current memory map is decided without much consideration. Need to improve
+* Current memory map is decided without much consideration. Need to improve
 ### Add image viewer from the original Haribote
-+ support jpeg
+* support jpeg
 ## Low Priority
 ### Add BMP to the image viewer
-+ Convert the original NASM to C or ARM assembler
+* Convert the original NASM to C or ARM assembler
