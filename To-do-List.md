@@ -6,6 +6,9 @@
 * control2 is removed
 * Need to fix clock divider
 
+### Fix strtol
+* Currently, 0 is interpreted as decimal. Need to fix.
+
 ### Improve ELF support
 * Current implementation of 32KB of 0s. Remove it.
 * Current implementation assumes the code start from 0x80008000. Make it closer to 0x8000000.
