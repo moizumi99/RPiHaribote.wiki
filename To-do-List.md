@@ -23,7 +23,15 @@
 ### Add image viewer from the original Haribote
 * support jpeg
 
+### Support Raspberry Pi Zero
+
 # Low Priority
 
 ### Add BMP to the image viewer
 * Convert the original NASM to C or ARM assembler
+
+### Support Raspberry Pi2
+
+# Wishlist
+
+### Add multi-core support
