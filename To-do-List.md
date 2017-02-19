@@ -1,5 +1,4 @@
-# To-do list
-## High priority
+# High priority
 ### Fix tview bug
 * Currently, tview does not accept any option. Error may be coming from memory
 
@@ -16,7 +15,7 @@
 ### Improve FAT16 support
 * Current implementation is bare minimum. It may not work with other SDCARD formatted differently
 
-## Medium priority
+# Medium priority
 
 ### Improve memory map
 * Current memory map is decided without much consideration. Need to improve
@@ -24,7 +23,7 @@
 ### Add image viewer from the original Haribote
 * support jpeg
 
-## Low Priority
+# Low Priority
 
 ### Add BMP to the image viewer
 * Convert the original NASM to C or ARM assembler
