@@ -1,6 +1,6 @@
 # High priority
-### Fix tview bug <= done
-* Currently, tview does not accept any option. Error may be coming from memory <= fixed
+### Fix tview bug <= done (Feb 19, 2017)
+* Currently, tview does not accept any option. Error may be coming from memory <= fixed (Feb 19, 2017)
 
 ### Fix sdcard.c
 * control2 is removed
