@@ -15,8 +15,9 @@
 
 ### Add tek (decompression) support
 
-### Improve FAT16 support
+### Improve FAT support
 * Current implementation is bare minimum. It may not work with other SDCARD formatted differently
+* Support FAT32 <= done
 
 # Medium priority
 
@@ -26,7 +27,7 @@
 ### Add image viewer from the original Haribote
 * support jpeg
 
-### Support Raspberry Pi Zero
+### Support Raspberry Pi Zero <= done
 
 # Low Priority
 
